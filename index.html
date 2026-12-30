@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumen Search · Danny Jiménez Palma</title>
+    <link rel="icon" href="./mark.svg" />
+  </head>
+  <body>
+    <canvas aria-hidden="true"></canvas>
+    <header>
+      <button id="home">
+        <img src="./mark.svg" width="36" alt="" />Lumen<span>Search</span>
+      </button>
+      <nav>
+        <button id="saved"></button><button id="locale"></button
+        ><a
+          href="https://github.com/djimenezcr07/lumen-search"
+          target="_blank"
+          rel="noopener"
+          aria-label="GitHub"
+          id="code"
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <img src="./mark.svg" alt="" width="94" />
+        <h1></h1>
+        <p></p>
+      </section>
+      <form>
+        <span id="lens"></span
+        ><input
+          type="search"
+          id="query"
+          maxlength="180"
+          autocomplete="off"
+          required
+        /><button id="submit"></button>
+      </form>
+      <div id="modes"></div>
+      <div id="examples"></div>
+      <section id="results" aria-live="polite"></section>
+    </main>
+    <footer>
+      <span>Danny Jiménez Palma &nbsp; · &nbsp; Costa Rica</span
+      ><button id="about"></button>
+    </footer>
+    <dialog>
+      <button id="close"></button>
+      <h2></h2>
+      <p></p>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
